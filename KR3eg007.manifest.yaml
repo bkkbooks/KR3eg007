@@ -1,0 +1,171 @@
+canonical_identifier: bkk:krp/KR3eg007/v1
+canonical_location: https://kanripo.org/bkk/KR3eg007/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 溫病指南
+  identifiers:
+    krp: KR3eg007
+  tags:
+    kr-categories: KR3eg
+    tls-dates: dat04210
+  source:
+    repository: tls-texts
+    path: data/tls/KR3eg007.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3eg007_000.yaml, hash: 'sha256:5b01f7af049c7f108792d0637babe63d9e05176044c570e1b82e60d243b69693'}
+  - {seq: 1, filename: KR3eg007_001.yaml, hash: 'sha256:2e27b4b7dc0caed500f618739abd297847c1d165d32efbe90e5481995aada8d4'}
+  - {seq: 3, filename: KR3eg007_003.yaml, hash: 'sha256:4d6c2d674715b1cc61be95b736a2995aef42f75f11da56c868b4b33711ca17ab'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3eg007_000.markers.yaml, hash: 'sha256:13f663fef6bf0cc8ba4d587a279595da13b040376227d84d46f6bf7163c92cce'}
+  - {seq: 1, role: markers, filename: assets/KR3eg007_001.markers.yaml, hash: 'sha256:1a9b096e854915c5a1ce567e14ae8a93d52b9f94ee356463694be5a9119812aa'}
+  - {seq: 3, role: markers, filename: assets/KR3eg007_003.markers.yaml, hash: 'sha256:bb0e2d04195d17b35a2701506e2cd69681f5a9b76d673908e12e9a604c487ca8'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3eg007_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 456
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR3eg007_jc_000-d3.h1s1
+    span:
+    - body
+    - 0
+    - 561
+  label: 凡例
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eg007_jc_001-d4.h1s1
+    span:
+    - body
+    - 0
+    - 7617
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3eg007_jc_001-d4d2
+    span:
+    - body
+    - 2
+    - 556
+  label: 溫病總論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eg007_jc_001-d4d3
+    span:
+    - body
+    - 556
+    - 952
+  label: 傷寒溫病辨四則
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eg007_jc_001-d4d4
+    span:
+    - body
+    - 952
+    - 3141
+  label: 風溫上焦篇
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eg007_jc_001-d4d5
+    span:
+    - body
+    - 3141
+    - 5636
+  label: 風溫中焦篇
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3eg007_jc_001-d4d6
+    span:
+    - body
+    - 5636
+    - 7617
+  label: 風溫下焦篇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg007_jc_003-d5.h1s1
+    span:
+    - body
+    - 0
+    - 6222
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3eg007_jc_003-d5d2
+    span:
+    - body
+    - 2
+    - 2197
+  label: 濕溫上焦篇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg007_jc_003-d5d3
+    span:
+    - body
+    - 2197
+    - 3747
+  label: 濕溫中焦篇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg007_jc_003-d5d4
+    span:
+    - body
+    - 3747
+    - 4583
+  label: 濕溫下焦篇
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg007_jc_003-d5d5
+    span:
+    - body
+    - 4583
+    - 6097
+  label: 附溫病治法要略
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3eg007_jc_003-d5d6
+    span:
+    - body
+    - 6097
+    - 6222
+  label: 附方
+  type: section
+  level: 2
+hash: sha256:45e4b740e985475c1d5e4d630f9f04bf51e64fa9a20a15109c105f2b7bd86888
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
